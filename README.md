@@ -1,5 +1,7 @@
 # Laravel Dynamic Content Builder
 
+[![CI](https://github.com/jamalapriadi/laravel-dynamic-content-builder/actions/workflows/ci.yml/badge.svg)](https://github.com/jamalapriadi/laravel-dynamic-content-builder/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/jamalapriadi/laravel-dynamic-content-builder?style=flat-square)](https://github.com/jamalapriadi/laravel-dynamic-content-builder/releases)
 ![PHP](https://img.shields.io/badge/PHP-%5E8.3-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Inertia.js](https://img.shields.io/badge/Inertia.js-3-9553E9?style=flat-square&logo=inertia&logoColor=white)
